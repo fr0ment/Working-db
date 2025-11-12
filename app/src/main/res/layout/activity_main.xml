@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Информация о студенте -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="Паньшин Илья Т-423901 ИСТ"
+        android:textColor="#D01616"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Кнопки категорий -->
+    <Button
+        android:id="@+id/btnFood"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Еда"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnClothes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Одежда"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnToys"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Игрушки"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Список товаров -->
+    <ListView
+        android:id="@+id/listViewProducts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
